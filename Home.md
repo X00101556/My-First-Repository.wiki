@@ -26,4 +26,6 @@ ___
 ###Implementing the Process
 Since the model we developed represents a cultural change for most organizations, the manner in which the process is implemented is critically important to the overall success of the program.  As such, the purpose of this section is to provide a framework for establishing an effective Defect Management Program.  The implementation approach presented in this section is based on the following general philosophies:
 
+More information can be found on this website [Defect Management](http://www.defectmanagement.com/defectmanagement/implement_process.htm).
+
 ![clipart](http://www.defectmanagement.com/defectmanagement/1564fdd0.png)
