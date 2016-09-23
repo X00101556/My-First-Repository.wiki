@@ -1,7 +1,7 @@
 #Managing the Software Defect Process
 
 ##Introduction
-Software defects are expensive. Moreover, the cost of finding and correcting these issues are one of the *most expensive* software development activities.
+Software defects are expensive. Moreover, the cost of finding and correcting these issues are one of the **most expensive** _software development activities_.
 
 ##Philosophies
 >The primary goal is to prevent defects.  Where this is not possible or practical, the goals are to both find the defect as quickly as possible and minimize the impact of the defect.
