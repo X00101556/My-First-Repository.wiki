@@ -1,7 +1,6 @@
 #Managing the Software Defect Process
 
 ##Introduction
-___
 Software defects are expensive. Moreover, the cost of finding and correcting these issues are one of the *most expensive* software development activities.
 
 ##Philosophies
@@ -12,6 +11,8 @@ Software defects are expensive. Moreover, the cost of finding and correcting the
 + As much as possible, the capture and analysis of the information should be automated.
 
 + Defect information should be used to improve the process.  This, in fact, is the primary reason for gathering defect information.
+
+___
 
 ###Object of Defect Prevention Process are:
 1. Identify and analyze the causes of defect, so that we reduce the occurrence of defect.
